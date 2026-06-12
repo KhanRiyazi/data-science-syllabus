@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Premium Roadmap | Learn & Teach</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- PARTICLES -->
+    <div class="particles-bg" id="particlesBg"></div>
+
+    <!-- TOP NAV -->
+    <nav class="topnav" id="topnav">
+        <a href="#" class="nav-logo">
+            <div class="icon-wrap"><i class="fa-solid fa-brain"></i></div>
+            DS<span style="color:var(--accent);">Hub</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#roadmap" class="active">Roadmap</a></li>
+            <li><a href="#timeline-sec">Timeline</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#roadmap" class="nav-cta">Start Learning</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#roadmap" onclick="closeMobileNav()">📘 Roadmap</a>
+        <a href="#timeline-sec" onclick="closeMobileNav()">📅 Timeline</a>
+        <a href="#resources" onclick="closeMobileNav()">🔗 Resources</a>
+        <a href="#roadmap" onclick="closeMobileNav()" style="background:var(--accent);color:#0a0f1e;">🚀 Start
+            Learning</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-badge">
+            <span class="dot"></span> Updated for 2026
+        </div>
+        <h1>Become a<br><span class="gradient-text">Data Scientist</span></h1>
+        <p>
+            Master Python, Statistics, Machine Learning, Deep Learning,
+            Generative AI, MLOps &amp; Data Engineering through a premium
+            industry-vetted roadmap with official resources.
+        </p>
+        <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="scrollToSection('roadmap')">
+                <i class="fa-solid fa-compass"></i> Explore Roadmap
+            </button>
+            <a href="#resources" class="btn btn-outline">
+                <i class="fa-solid fa-link"></i> Official Resources
+            </a>
+        </div>
+        <div class="stats-row">
+            <div class="stat-item">
+                <div class="num">5</div>
+                <div class="lbl">Phases</div>
+            </div>
+            <div class="stat-item">
+                <div class="num">12+</div>
+                <div class="lbl">Modules</div>
+            </div>
+            <div class="stat-item">
+                <div class="num">60+</div>
+                <div class="lbl">Topics</div>
+            </div>
+            <div class="stat-item">
+                <div class="num">100%</div>
+                <div class="lbl">Free Links</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <div class="container" id="roadmap">
+        <div class="section-header">
+            <span class="tag">📚 Curriculum</span>
+            <h2>Premium Data Science Syllabus</h2>
+            <p>Click each phase to expand and explore topics with official documentation links.</p>
+        </div>
+
+        <!-- SEARCH -->
+        <div class="search-wrap">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="searchInput" placeholder="Search topics... (e.g., Regression, CNN, NumPy)"
+                oninput="filterTopics()">
+        </div>
+
+        <!-- PHASE 1 -->
+        <div class="phase-card" data-phase="python">
+            <button class="phase-btn" onclick="togglePhase(this)" aria-expanded="false">
+                <div class="phase-num">1</div>
+                <div class="phase-info">
+                    Python Programming
+                    <small>Foundation · Core & OOP</small>
+                </div>
+                <i class="fa-solid fa-chevron-down phase-arrow"></i>
+            </button>
+            <div class="phase-content">
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon python"><i class="fa-brands fa-python"></i></span>
+                            Core Python
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">Variables & Data Types</span>
+                                <a href="https://docs.python.org/3/library/stdtypes.html" target="_blank" rel="noopener"
+                                    class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Strings & Formatting</span>
+                                <a href="https://docs.python.org/3/library/string.html" target="_blank" rel="noopener"
+                                    class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Lists & List Comprehensions</span>
+                                <a href="https://docs.python.org/3/tutorial/datastructures.html" target="_blank"
+                                    rel="noopener" class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Tuples & Immutability</span>
+                                <a href="https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences"
+                                    target="_blank" rel="noopener" class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Dictionaries & Sets</span>
+                                <a href="https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+                                    target="_blank" rel="noopener" class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Functions & Lambda</span>
+                                <a href="https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+                                    target="_blank" rel="noopener" class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon python"><i class="fa-solid fa-cubes"></i></span>
+                            Object Oriented Programming
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">Classes & Objects</span>
+                                <a href="https://docs.python.org/3/tutorial/classes.html" target="_blank" rel="noopener"
+                                    class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Inheritance</span>
+                                <a href="https://docs.python.org/3/tutorial/classes.html#inheritance" target="_blank"
+                                    rel="noopener" class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Polymorphism</span>
+                                <a href="https://docs.python.org/3/tutorial/classes.html#inheritance" target="_blank"
+                                    rel="noopener" class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Encapsulation & Abstraction</span>
+                                <a href="https://docs.python.org/3/tutorial/classes.html#private-variables"
+                                    target="_blank" rel="noopener" class="official-link">Python Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PHASE 2 -->
+        <div class="phase-card" data-phase="math">
+            <button class="phase-btn" onclick="togglePhase(this)" aria-expanded="false">
+                <div class="phase-num">2</div>
+                <div class="phase-info">
+                    Mathematics & Statistics
+                    <small>Foundation · Stats & Probability</small>
+                </div>
+                <i class="fa-solid fa-chevron-down phase-arrow"></i>
+            </button>
+            <div class="phase-content">
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon math"><i class="fa-solid fa-chart-simple"></i></span>
+                            Descriptive Statistics
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">Mean, Median & Mode</span>
+                                <a href="https://docs.scipy.org/doc/scipy/reference/stats.html" target="_blank"
+                                    rel="noopener" class="official-link">SciPy Stats <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Variance & Standard Deviation</span>
+                                <a href="https://numpy.org/doc/stable/reference/routines.statistics.html"
+                                    target="_blank" rel="noopener" class="official-link">NumPy Stats <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Correlation & Covariance</span>
+                                <a href="https://numpy.org/doc/stable/reference/generated/numpy.corrcoef.html"
+                                    target="_blank" rel="noopener" class="official-link">NumPy Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Skewness & Kurtosis</span>
+                                <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.skew.html"
+                                    target="_blank" rel="noopener" class="official-link">SciPy Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon math"><i class="fa-solid fa-dice"></i></span>
+                            Probability Theory
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">Probability Rules & Axioms</span>
+                                <a href="https://www.khanacademy.org/math/statistics-probability/probability-library"
+                                    target="_blank" rel="noopener" class="official-link">Khan Academy <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Bayes Theorem</span>
+                                <a href="https://docs.scipy.org/doc/scipy/reference/stats.html" target="_blank"
+                                    rel="noopener" class="official-link">SciPy Stats <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Random Variables</span>
+                                <a href="https://numpy.org/doc/stable/reference/random/index.html" target="_blank"
+                                    rel="noopener" class="official-link">NumPy Random <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Distributions (Normal, Binomial, Poisson)</span>
+                                <a href="https://docs.scipy.org/doc/scipy/reference/stats.html#probability-distributions"
+                                    target="_blank" rel="noopener" class="official-link">SciPy Distributions <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PHASE 3 -->
+        <div class="phase-card" data-phase="data">
+            <button class="phase-btn" onclick="togglePhase(this)" aria-expanded="false">
+                <div class="phase-num">3</div>
+                <div class="phase-info">
+                    Data Analysis & Manipulation
+                    <small>NumPy · Pandas · Visualization</small>
+                </div>
+                <i class="fa-solid fa-chevron-down phase-arrow"></i>
+            </button>
+            <div class="phase-content">
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon data"><i class="fa-solid fa-table-cells"></i></span>
+                            NumPy
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">Arrays & Vectorization</span>
+                                <a href="https://numpy.org/doc/stable/user/absolute_beginners.html" target="_blank"
+                                    rel="noopener" class="official-link">NumPy Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Broadcasting</span>
+                                <a href="https://numpy.org/doc/stable/user/basics.broadcasting.html" target="_blank"
+                                    rel="noopener" class="official-link">NumPy Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Universal Functions (ufuncs)</span>
+                                <a href="https://numpy.org/doc/stable/reference/ufuncs.html" target="_blank"
+                                    rel="noopener" class="official-link">NumPy Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon data"><i class="fa-solid fa-file-csv"></i></span>
+                            Pandas
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">DataFrames & Series</span>
+                                <a href="https://pandas.pydata.org/docs/user_guide/dsintro.html" target="_blank"
+                                    rel="noopener" class="official-link">Pandas Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Data Cleaning & Missing Values</span>
+                                <a href="https://pandas.pydata.org/docs/user_guide/missing_data.html" target="_blank"
+                                    rel="noopener" class="official-link">Pandas Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Merging & Joining</span>
+                                <a href="https://pandas.pydata.org/docs/user_guide/merging.html" target="_blank"
+                                    rel="noopener" class="official-link">Pandas Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">GroupBy & Aggregation</span>
+                                <a href="https://pandas.pydata.org/docs/user_guide/groupby.html" target="_blank"
+                                    rel="noopener" class="official-link">Pandas Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PHASE 4 -->
+        <div class="phase-card" data-phase="ml">
+            <button class="phase-btn" onclick="togglePhase(this)" aria-expanded="false">
+                <div class="phase-num">4</div>
+                <div class="phase-info">
+                    Machine Learning
+                    <small>Supervised · Unsupervised · Ensembles</small>
+                </div>
+                <i class="fa-solid fa-chevron-down phase-arrow"></i>
+            </button>
+            <div class="phase-content">
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon ml"><i class="fa-solid fa-robot"></i></span>
+                            Supervised Learning
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">Linear Regression</span>
+                                <a href="https://scikit-learn.org/stable/modules/linear_model.html" target="_blank"
+                                    rel="noopener" class="official-link">Scikit-learn <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Logistic Regression</span>
+                                <a href="https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+                                    target="_blank" rel="noopener" class="official-link">Scikit-learn <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Decision Trees</span>
+                                <a href="https://scikit-learn.org/stable/modules/tree.html" target="_blank"
+                                    rel="noopener" class="official-link">Scikit-learn <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Random Forest</span>
+                                <a href="https://scikit-learn.org/stable/modules/ensemble.html#random-forests"
+                                    target="_blank" rel="noopener" class="official-link">Scikit-learn <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">XGBoost</span>
+                                <a href="https://xgboost.readthedocs.io/en/stable/" target="_blank" rel="noopener"
+                                    class="official-link">XGBoost Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon ml"><i class="fa-solid fa-diagram-project"></i></span>
+                            Unsupervised Learning
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">K-Means Clustering</span>
+                                <a href="https://scikit-learn.org/stable/modules/clustering.html#k-means"
+                                    target="_blank" rel="noopener" class="official-link">Scikit-learn <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">PCA (Dimensionality Reduction)</span>
+                                <a href="https://scikit-learn.org/stable/modules/decomposition.html#pca" target="_blank"
+                                    rel="noopener" class="official-link">Scikit-learn <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">Hierarchical Clustering</span>
+                                <a href="https://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering"
+                                    target="_blank" rel="noopener" class="official-link">Scikit-learn <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PHASE 5 -->
+        <div class="phase-card" data-phase="dl">
+            <button class="phase-btn" onclick="togglePhase(this)" aria-expanded="false">
+                <div class="phase-num">5</div>
+                <div class="phase-info">
+                    Deep Learning & Generative AI
+                    <small>Neural Networks · Transformers · LLMs</small>
+                </div>
+                <i class="fa-solid fa-chevron-down phase-arrow"></i>
+            </button>
+            <div class="phase-content">
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon dl"><i class="fa-solid fa-network-wired"></i></span>
+                            Deep Learning
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">Neural Networks Basics</span>
+                                <a href="https://pytorch.org/tutorials/beginner/basics/intro.html" target="_blank"
+                                    rel="noopener" class="official-link">PyTorch <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">CNN (Convolutional Neural Networks)</span>
+                                <a href="https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html"
+                                    target="_blank" rel="noopener" class="official-link">PyTorch <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">RNN & LSTM</span>
+                                <a href="https://pytorch.org/docs/stable/nn.html#recurrent-layers" target="_blank"
+                                    rel="noopener" class="official-link">PyTorch Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="module">
+                    <button class="module-btn" onclick="toggleModule(this)">
+                        <span style="display:flex;align-items:center;">
+                            <span class="mod-icon dl"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                            Generative AI
+                        </span>
+                        <i class="fa-solid fa-chevron-down mod-chevron"></i>
+                    </button>
+                    <div class="module-content">
+                        <ul>
+                            <li>
+                                <span class="topic-name">Transformers Architecture</span>
+                                <a href="https://huggingface.co/docs/transformers/index" target="_blank" rel="noopener"
+                                    class="official-link">Hugging Face <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">LLMs (Large Language Models)</span>
+                                <a href="https://huggingface.co/docs/transformers/main/en/llm_tutorial" target="_blank"
+                                    rel="noopener" class="official-link">Hugging Face <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">LangChain Framework</span>
+                                <a href="https://python.langchain.com/docs/get_started/introduction" target="_blank"
+                                    rel="noopener" class="official-link">LangChain Docs <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">RAG (Retrieval-Augmented Generation)</span>
+                                <a href="https://python.langchain.com/docs/tutorials/rag/" target="_blank"
+                                    rel="noopener" class="official-link">LangChain RAG <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                            <li>
+                                <span class="topic-name">AI Agents</span>
+                                <a href="https://python.langchain.com/docs/modules/agents/" target="_blank"
+                                    rel="noopener" class="official-link">LangChain Agents <i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TIMELINE -->
+    <div class="container" id="timeline-sec">
+        <div class="section-header">
+            <span class="tag">📅 Journey</span>
+            <h2>Learning Timeline</h2>
+            <p>A realistic 12-month path from beginner to AI-ready data scientist.</p>
+        </div>
+        <div class="timeline">
+            <div class="step">
+                <div class="step-num">01</div>
+                <h3>Month 1-2</h3>
+                <p>Python Programming &amp; Core Concepts</p>
+            </div>
+            <div class="step">
+                <div class="step-num">02</div>
+                <h3>Month 3</h3>
+                <p>Mathematics &amp; Statistics Foundations</p>
+            </div>
+            <div class="step">
+                <div class="step-num">03</div>
+                <h3>Month 4-5</h3>
+                <p>Data Analysis with NumPy &amp; Pandas</p>
+            </div>
+            <div class="step">
+                <div class="step-num">04</div>
+                <h3>Month 6-8</h3>
+                <p>Machine Learning Algorithms</p>
+            </div>
+            <div class="step">
+                <div class="step-num">05</div>
+                <h3>Month 9-12</h3>
+                <p>Deep Learning &amp; Generative AI</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- RESOURCES -->
+    <div class="container" id="resources">
+        <div class="section-header">
+            <span class="tag">🔗 Resources</span>
+            <h2>Official Documentation Hub</h2>
+            <p>Bookmark these essential references for your learning journey.</p>
+        </div>
+        <div class="resources-grid">
+            <a href="https://docs.python.org/3/" target="_blank" rel="noopener" class="resource-card">
+                <div class="res-icon" style="background:rgba(55,118,179,0.25);color:#5b9bd5;"><i
+                        class="fa-brands fa-python"></i></div>
+                <div>
+                    <h4>Python Official Docs</h4>
+                    <p>Complete language reference & tutorials</p>
+                </div>
+            </a>
+            <a href="https://numpy.org/doc/stable/" target="_blank" rel="noopener" class="resource-card">
+                <div class="res-icon" style="background:rgba(16,185,129,0.25);color:#10b981;"><i
+                        class="fa-solid fa-table-cells"></i></div>
+                <div>
+                    <h4>NumPy Documentation</h4>
+                    <p>Scientific computing & array operations</p>
+                </div>
+            </a>
+            <a href="https://pandas.pydata.org/docs/" target="_blank" rel="noopener" class="resource-card">
+                <div class="res-icon" style="background:rgba(245,158,11,0.25);color:#f59e0b;"><i
+                        class="fa-solid fa-file-csv"></i></div>
+                <div>
+                    <h4>Pandas Documentation</h4>
+                    <p>Data manipulation & analysis toolkit</p>
+                </div>
+            </a>
+            <a href="https://scikit-learn.org/stable/" target="_blank" rel="noopener" class="resource-card">
+                <div class="res-icon" style="background:rgba(236,72,153,0.25);color:#ec4899;"><i
+                        class="fa-solid fa-robot"></i></div>
+                <div>
+                    <h4>Scikit-learn</h4>
+                    <p>Machine Learning library reference</p>
+                </div>
+            </a>
+            <a href="https://pytorch.org/docs/stable/" target="_blank" rel="noopener" class="resource-card">
+                <div class="res-icon" style="background:rgba(238,77,44,0.25);color:#ee4d2c;"><i
+                        class="fa-solid fa-fire"></i></div>
+                <div>
+                    <h4>PyTorch Documentation</h4>
+                    <p>Deep Learning framework guides</p>
+                </div>
+            </a>
+            <a href="https://huggingface.co/docs" target="_blank" rel="noopener" class="resource-card">
+                <div class="res-icon" style="background:rgba(255,200,50,0.25);color:#ffc832;"><i
+                        class="fa-solid fa-face-smile"></i></div>
+                <div>
+                    <h4>Hugging Face</h4>
+                    <p>Transformers & Generative AI hub</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>🚀 Data Science Roadmap 2026</h2>
+        <div class="footer-tags">
+            <span>Python</span><span>SQL</span><span>Machine Learning</span>
+            <span>Deep Learning</span><span>Generative AI</span><span>MLOps</span>
+            <span>Data Engineering</span><span>NLP</span><span>Computer Vision</span>
+        </div>
+        <p class="copy">&copy; 2026 DataScience Hub · All official links belong to their respective owners.</p>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"
+        onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
